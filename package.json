@@ -1,0 +1,19 @@
+{
+  "name": "activity-ranking-api-bdd",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BDD acceptance tests for Activity Ranking API",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "test": "cucumber-js",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  }
+}
